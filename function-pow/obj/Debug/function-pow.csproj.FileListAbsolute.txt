@@ -1,0 +1,6 @@
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\bin\Debug\function-pow.exe.config
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\bin\Debug\function-pow.exe
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\bin\Debug\function-pow.pdb
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\obj\Debug\function-pow.csprojResolveAssemblyReference.cache
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\obj\Debug\function-pow.exe
+C:\Users\almas\Desktop\New folder\function-pow\function-pow\obj\Debug\function-pow.pdb
